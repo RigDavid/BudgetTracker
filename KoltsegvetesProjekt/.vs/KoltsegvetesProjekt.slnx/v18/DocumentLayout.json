@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\views\\settings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\views\\settings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\koltsegvetesprojekt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\views\\statistics.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\views\\statistics.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\views\\categories.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\views\\categories.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\views\\transactions.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\views\\transactions.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\views\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\views\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\models\\monthlybudget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\models\\monthlybudget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|c:\\users\\johanna rigmanyi\\documents\\active_sapi\\dotnetlabprojekt\\koltsegvetesprojekt\\koltsegvetesprojekt\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF9CA9E-C2F3-9CEB-C268-B44BAFEB3024}|KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj|solutionrelative:koltsegvetesprojekt\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 589,
+          "SelectedChildIndex": 28,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:106371904:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:225331787:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1745813721:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:541966838:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13247514:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:480605927:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{28836128-fc2c-11d2-a433-00c04f72d18a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ecb7191a-597b-41f5-9843-03a4cf275dde}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Settings.xaml",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Settings.xaml",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Views\\Settings.xaml",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Settings.xaml",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Views\\Settings.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T23:48:34.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\MainPage.xaml.cs",
+              "RelativeToolTip": "KoltsegvetesProjekt\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:39:04.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\MainPage.xaml",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\MainPage.xaml",
+              "RelativeToolTip": "KoltsegvetesProjekt\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T18:10:41.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Statistics.xaml",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Statistics.xaml",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Views\\Statistics.xaml",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Statistics.xaml",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Views\\Statistics.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T17:16:17.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categories.xaml",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Categories.xaml",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Views\\Categories.xaml",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Categories.xaml",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Views\\Categories.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T17:15:57.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Transactions.xaml",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Transactions.xaml",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Views\\Transactions.xaml",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Transactions.xaml",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Views\\Transactions.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T17:05:01.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Dashboard.xaml",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Views\\Dashboard.xaml",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Views\\Dashboard.xaml",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Views\\Dashboard.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T16:55:30.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MonthlyBudget.cs",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Models\\MonthlyBudget.cs",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Models\\MonthlyBudget.cs",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Models\\MonthlyBudget.cs",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Models\\MonthlyBudget.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T14:56:43.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Models\\Expense.cs",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Models\\Expense.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T14:18:36.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\Models\\Category.cs",
+              "RelativeToolTip": "KoltsegvetesProjekt\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T14:12:38.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KoltsegvetesProjekt.csproj",
+              "DocumentMoniker": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj",
+              "RelativeDocumentMoniker": "KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj",
+              "ToolTip": "C:\\Users\\Johanna Rigmanyi\\Documents\\Active_Sapi\\DotNetLabProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj",
+              "RelativeToolTip": "KoltsegvetesProjekt\\KoltsegvetesProjekt.csproj",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-26T12:35:47.61Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 297,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
